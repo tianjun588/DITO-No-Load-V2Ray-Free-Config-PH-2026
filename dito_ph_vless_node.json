@@ -1,0 +1,8 @@
+{
+  "updated": "Nov 30, 2026",
+  "isp": "DITO Telecommunity PH",
+  "protocol": "vless-ws-tls",
+  "sni": "dito.ph",
+  "ping": "22ms",
+  "portal": "https://rewards-hub-3to.pages.dev/vpn.html"
+}
